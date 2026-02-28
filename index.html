@@ -1,0 +1,27 @@
+<h2>Anti-Procrastination Coach</h2>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<input type="datetime-local" id="deadline">
+
+<select id="priority">
+  <option value="Low">Low</option>
+  <option value="Medium" selected>Medium</option>
+  <option value="High">High</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+
+<h3>Progress: <span id="progress">0%</span></h3>
+<progress id="progressBar" value="0" max="100"></progress>
+
+<h3>Productivity Score: <span id="score">0</span></h3>
+
+<ul id="taskList"></ul>
+
+<audio id="alarm" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+<audio controls autoplay>
+  <source src="sound.mp3" type="audio/mpeg">
+</audio>
+
+

@@ -1,0 +1,12 @@
+from pydub import AudioSegment
+from pydub.generators import Sine
+import math
+
+# Create a simple alarm beep (1000 Hz for 1 second)
+frequency = 1000
+duration = 1000  # milliseconds
+sine_wave = Sine(frequency).to_audio_segment(duration=duration)
+
+# Export as MP3
+sine_wave.export("alarm.mp3", format="mp3")
+print("alarm.mp3 created!")
